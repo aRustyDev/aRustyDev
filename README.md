@@ -17,7 +17,6 @@ Software engineer building things with Rust, TypeScript, and Go.
 | Repo | Version | Date |
 |------|---------|------|
 | [thrust](https://github.com/aRustyDev/thrust) | `v0.4.0` | 2026-11-19 |
-| [plane](https://github.com/aRustyDev/plane) | `v1.4.3` | 2026-08-05 |
 
 ## 📝 Recent Blog Posts
 
