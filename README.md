@@ -12,11 +12,7 @@ Software engineer building things with Rust, TypeScript, and Go.
 
 ![Top Repos](readme/assets/top-repos.svg)
 
-## 🏷️ Recent Releases
 
-| Repo | Version | Date |
-|------|---------|------|
-| [thrust](https://github.com/aRustyDev/thrust) | `v0.4.0` | 2026-11-19 |
 
 ## 📝 Recent Blog Posts
 
