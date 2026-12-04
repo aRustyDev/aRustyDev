@@ -16,7 +16,7 @@ Software engineer building things with Rust, TypeScript, and Go.
 
 | Repo | Version | Date |
 |------|---------|------|
-| [okf-release-e2e-20261203](https://github.com/aRustyDev/okf-release-e2e-20261203) | `v0.1.0` | 2026-12-03 |
+| [okf-release-e2e-20261203](https://github.com/aRustyDev/okf-release-e2e-20261203) | `v0.1.1` | 2026-12-04 |
 
 ## 📝 Recent Blog Posts
 
