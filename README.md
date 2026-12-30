@@ -16,7 +16,6 @@ Software engineer building things with Rust, TypeScript, and Go.
 
 | Repo | Version | Date |
 |------|---------|------|
-| [terrapod](https://github.com/aRustyDev/terrapod) | `pricesheet` | 2026-12-07 |
 | [homebrew-okf-e2e-20261203](https://github.com/aRustyDev/homebrew-okf-e2e-20261203) | `okf-0.1.3` | 2026-12-04 |
 | [pre-commit-hooks](https://github.com/aRustyDev/pre-commit-hooks) | `v0.3.0` | 2025-07-08 |
 
